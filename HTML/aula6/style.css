@@ -1,0 +1,40 @@
+*{
+    margin: 0;
+}
+
+/* Seletores */
+#menu { height: 70px; background-color: aqua; display: flex;}
+
+
+li, a{
+    display: inline-block;
+    text-decoration: none;
+}
+a{
+    padding-left: 20px;
+    color: black;
+}
+ul {
+    width: 100%;
+    text-align: right;
+}
+.box1{
+    height: 190px;
+    background-color: #290000be;
+    width: 50%;
+}
+.box2{
+    height: 190px;
+    width: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: blueviolet;
+}
+div{
+    display:flex;
+}
+
+.container3{
+    display: flex;
+}

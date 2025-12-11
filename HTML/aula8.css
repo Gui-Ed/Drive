@@ -1,0 +1,60 @@
+body{
+    margin:0;
+    padding: 0;
+    color:white;
+    font-family: sans-serif;
+    overflow-wrap: break-word;
+    font-size:20px ;
+    line-height: 1.5;
+}
+
+.wrapper{
+    width: 100px;
+    margin: 0 auto;
+}
+
+main{
+    display: block;
+    background-color: antiquewhite;
+}
+
+section.module.parallax-1{
+    background-image: url(https://cdn.pixabay.com/photo/2017/09/01/23/41/wolf-2705885_1280.jpg);
+}
+/* PIXABAY - SITE DE FOTOGRAFIA */
+section.module.parallax-2{
+    background-image: url(https://cdn.pixabay.com/photo/2023/07/22/05/50/wolf-8142720_1280.png);
+}
+section.module.parallax-3{
+    background-image: url(https://cdn.pixabay.com/photo/2024/05/10/12/36/animal-8753001_1280.jpg);
+}
+
+.container{
+    width: 100%;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+section.module p{
+    margin-bottom: 40px;
+}
+section.module:last-child{
+    margin-bottom: 0;
+}
+section.module h2{
+    margin-bottom: 40px;
+    font-size: 30px;
+}
+section.module.container {
+padding: 40px 0;
+background-color: black;
+}
+section.module.parallax{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 100vh !important;
+    width: 100%;
+    position: relative;
+    background-position: 50% 50%;
+}
